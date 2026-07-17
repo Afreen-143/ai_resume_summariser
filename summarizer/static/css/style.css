@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    min-height: 100vh;
+    color: white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+
+.navbar h1{
+    font-size: 35px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+
+/* CONTAINER */
+
+.container{
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+
+/* DASHBOARD GRID */
+
+.dashboard{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.4);
+}
+
+
+/* HEADINGS */
+
+h1{
+    margin-bottom: 10px;
+}
+
+
+h2{
+    margin-bottom: 20px;
+    color: #38bdf8;
+    font-size: 24px;
+}
+
+
+p{
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e2e8f0;
+}
+
+
+/* BUTTON */
+
+button{
+    background: linear-gradient(to right, #06b6d4, #3b82f6);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 4px 15px rgba(59,130,246,0.4);
+}
+
+
+button:hover{
+    transform: scale(1.05);
+    background: linear-gradient(to right, #0ea5e9, #2563eb);
+}
+
+
+/* FILE INPUT */
+
+input[type="file"]{
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* SCORE CARD */
+
+.score-card{
+    background: linear-gradient(135deg, #51074c, #22c55e);
+    text-align: center;
+}
+
+
+.score{
+    font-size: 75px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: white;
+}
+
+
+/* EMAIL CARD */
+
+.email-card{
+    background: linear-gradient(135deg, #f97316, #286772);
+}
+
+
+/* SKILLS CARD */
+
+.skills-card{
+    background: linear-gradient(135deg, #793d78, #653460);
+}
+
+
+/* SKILLS */
+
+.skills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+.skill-badge{
+    background: rgba(255,255,255,0.2);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+/* RESUME CARD */
+
+.resume-card{
+    background: linear-gradient(135deg, #ec4899, #d946ef);
+}
+
+
+/* TEXTAREA */
+
+textarea{
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+    resize: none;
+    font-size: 15px;
+    margin-top: 10px;
+    background-color: rgba(255,255,255,0.15);
+    color: white;
+}
+
+
+/* CENTER */
+
+.center{
+    text-align: center;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .dashboard{
+        grid-template-columns: 1fr;
+    }
+
+    .navbar h1{
+        font-size: 28px;
+    }
+
+    .score{
+        font-size: 55px;
+    }
+}
+/* DIFFERENT COLORS FOR TECHNOLOGIES */
+
+/* PYTHON */
+
+.python{
+    background: #3776AB;
+    color: white;
+}
+
+
+/* DJANGO */
+
+.django{
+    background: #092E20;
+    color: white;
+}
+
+
+/* HTML */
+
+.html{
+    background: #E34F26;
+    color: white;
+}
+
+
+/* CSS */
+
+.css{
+    background: #1572B6;
+    color: white;
+}
+
+
+/* JAVASCRIPT */
+
+.javascript{
+    background: #F7DF1E;
+    color: black;
+}
+
+
+/* REACT */
+
+.react{
+    background: #61DAFB;
+    color: black;
+}
+
+
+/* JAVA */
+
+.java{
+    background: #f89820;
+    color: white;
+}
+
+
+/* SQL */
+
+.sql{
+    background: #336791;
+    color: white;
+}
+
+
+/* MACHINE LEARNING */
+
+.machine-learning{
+    background: #8B5CF6;
+    color: white;
+}
+
+
+/* DATA SCIENCE */
+
+.data-science{
+    background: #EC4899;
+    color: white;
+}
+/* SUMMARY BOX */
+
+/* SUMMARY BOX */
+
+.summary-box{
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* HEADING STYLING */
+
+.summary-box h3{
+    margin-bottom: 8px;
+    font-size: 22px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    display: inline-block;
+    color: white;
+}
+
+
+/* EDUCATION */
+
+.summary-box:nth-child(1) h3{
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+}
+
+
+/* EXPERIENCE */
+
+.summary-box:nth-child(3) h3{
+    background: linear-gradient(to right, #16a34a, #22c55e);
+}
+
+
+/* PROJECTS */
+
+.summary-box:nth-child(5) h3{
+    background: linear-gradient(to right, #7c3aed, #9333ea);
+}
+
+
+/* CERTIFICATIONS */
+
+.summary-box:nth-child(7) h3{
+    background: linear-gradient(to right, #ea580c, #f97316);
+}
+
+
+/* OBJECTIVE */
+
+.summary-box:nth-child(9) h3{
+    background: linear-gradient(to right, #db2777, #ec4899);
+}
+
+
+/* SUMMARY TEXT */
+
+.summary-box p{
+    color: #f1f5f9;
+    font-size: 16px;
+    margin-top: 10px;
+}

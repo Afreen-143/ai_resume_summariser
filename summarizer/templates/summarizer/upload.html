@@ -1,0 +1,45 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Upload Resume</title>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+
+    <h1>Upload Resume</h1>
+
+</div>
+
+
+<div class="container">
+
+    <div class="card center">
+
+        <h2>Select Resume File</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            {% csrf_token %}
+
+            <input type="file" name="resume" required>
+
+            <br><br>
+
+            <button type="submit">
+                Analyse Resume
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

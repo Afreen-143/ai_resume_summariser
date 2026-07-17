@@ -1,0 +1,107 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>AI Resume Dashboard</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <h1>AI Resume Dashboard</h1>
+
+    </div>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <div class="dashboard">
+
+
+            <!-- SCORE CARD -->
+
+            <div class="card score-card">
+
+                <h2>Resume Score</h2>
+
+                <div class="score">
+
+                    {{ score }}%
+
+                </div>
+
+            </div>
+
+
+
+            <!-- EMAIL CARD -->
+
+            <div class="card email-card">
+
+                <h2>Email</h2>
+
+                <p>{{ email }}</p>
+
+            </div>
+
+
+
+            <!-- SKILLS CARD -->
+
+            <div class="card skills-card">
+
+                <h2>Detected Skills</h2>
+
+                <div class="skills">
+
+                    {% for skill in skills %}
+
+                        <div class="skill-badge {{ skill|lower|slugify }}">
+
+                            {{ skill }}
+
+                        </div>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+
+
+            <!-- AI SUMMARY CARD -->
+
+            <div class="card resume-card">
+
+                <h2>AI Resume Summary</h2>
+
+                {% for heading, content in summary.items %}
+
+                    <div class="summary-box">
+
+                        <h3>{{ heading }}</h3>
+
+                        <p>{{ content }}</p>
+
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
